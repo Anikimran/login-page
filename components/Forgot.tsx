@@ -1,11 +1,12 @@
 "use client";
 
 import { Battery, SignalHigh, Wifi } from "lucide-react";
+import Link from "next/link";
 
 export default function LoginPage() {
   return (
     <div className="min-h-screen flex items-center justify-center bg-gray-100 px-4">
-      <div className="w-full max-w-md bg-white rounded-2xl shadow-lg p-6">
+      <div className="w-full max-w-md bg-white rounded-2xl shadow-lg p-6 h-[600px]">
         {/* Status Bar */}
         <div className="flex items-center justify-between mb-6 text-sm font-medium">
           <span>9:41</span>
@@ -39,10 +40,14 @@ export default function LoginPage() {
         {/* Password */}
 
         {/* Login Button */}
-        <button className="w-full py-2 rounded-full bg-[#2B8761] text-white font-semibold hover:bg-green-700 transition mt-90">
-          Send Reset Instruction
-        </button>
-
+        <div className="mt-50">
+          <Link
+            href="/verify"
+            className="w-full py-2 rounded-full bg-[#2B8761] text-white font-semibold hover:bg-green-700 transition p-5 text-center ml-20"
+          >
+            Send Reset Instruction
+          </Link>
+        </div>
         {/* Divider */}
       </div>
     </div>
